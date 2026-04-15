@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/sportListFragment">
+
+    <fragment
+        android:id="@+id/sportListFragment"
+        android:name="com.example.task5c_s225138694.ui.SportListFragment"
+        android:label="Story" >
+
+        <!-- Action to change fragment from SportListFragment to DetailSportFragment -->
+        <action
+            android:id="@+id/action_sportListFragment_to_detailSportFragment"
+            app:destination="@id/detailSportFragment" />
+
+        <!-- Action to change fragment from SportListFragment to BookmarkFragment -->
+        <action
+            android:id="@+id/action_sportListFragment_to_BookmarkFragment"
+            app:destination="@id/bookmarkFragment"/>
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookmarkFragment"
+        android:name="com.example.task5c_s225138694.ui.BookmarkFragment"
+        android:label="Bookmark" >
+
+        <!-- Action to change fragment from BookmarkFragment to DetailSportFragment -->
+        <action
+            android:id="@+id/action_bookmarkFragment_to_detailSportFragment"
+            app:destination="@id/detailSportFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/detailSportFragment"
+        android:name="com.example.task5c_s225138694.ui.DetailSportFragment"
+        android:label="Detail Story">
+
+    </fragment>
+</navigation>
